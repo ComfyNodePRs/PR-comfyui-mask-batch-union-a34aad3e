@@ -1,0 +1,13 @@
+[project]
+name = "comfyui-mask-batch-union"
+version = "1.0.0"
+description = "ComfyUI node to merge a batch of masks into a single mask via max or sum_clamp"
+license = "MIT"
+
+[project.urls]
+Repository = "https://github.com/kevinkessler/comfyui-mask-batch-union"
+
+[tool.comfy]
+PublisherId = "kevinkessler"
+DisplayName = "Mask Batch Union"
+Icon = ""
